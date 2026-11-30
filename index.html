@@ -105,6 +105,14 @@
       "currenciesAccepted": "EUR",
       "acceptsReservations": "True",
       "menu": "https://baosushi-dreieich.de/#speisekarte",
+      "areaServed": [
+        "Sprendlingen",
+        "Buchschlag",
+        "Dreieichenhain",
+        "Götzenhain",
+        "Langen",
+        "Neu-Isenburg"
+      ],
       "sameAs": [
         "https://maps.app.goo.gl/uJXsNeZdbAQcejPR8"
       ]
@@ -158,6 +166,7 @@
           </svg>
         </button>
         <a href="#speisekarte">Speisekarte</a>
+        <a href="#lieferung">Lieferservice</a>
         <a href="kontakt.html">Kontakt</a>
         <a href="impressum.html">Impressum</a>
       </nav>
@@ -376,9 +385,9 @@
     <section class="section section--cream section--tight-top">
       <div class="shell split split--reverse">
         <div class="split__copy">
-          <p class="eyebrow">Vor Ort oder zum Mitnehmen</p>
+          <p class="eyebrow">Vor Ort, zum Mitnehmen oder geliefert</p>
           <h2>Mittagspause oder gemütlicher Abend</h2>
-          <p>Ob du mittags schnell etwas Warmes brauchst oder abends in Ruhe essen willst: Bei uns ist beides möglich. Setz dich in unser kleines Bistro oder nimm dein Essen einfach mit nach Hause oder ins Büro.</p>
+          <p>Ob du mittags schnell etwas Warmes brauchst oder abends in Ruhe essen willst: Bei uns ist beides möglich. Setz dich in unser kleines Bistro, nimm dein Essen mit oder lass es dir nach Hause oder ins Büro <a href="#lieferung">liefern</a>.</p>
         </div>
         <div class="split__media">
           <img src="assets/img/crispy-rolls.webp" width="1024" height="768" alt="Frittierte Crispy Sushi Rolls mit Teriyaki-Sauce und Sesam auf einer Schieferplatte" loading="lazy">
@@ -471,7 +480,7 @@
           <p class="eyebrow">Anfahrt</p>
           <h2>So findest du uns</h2>
           <p>Du findest uns mitten in Sprendlingen in der Frankfurter Straße 33, nur wenige Minuten von Buchschlag, Dreieichenhain und Neu-Isenburg entfernt. Täglich mittags von 11:00 bis 14:30 und abends von 17:00 bis 21:30 Uhr.</p>
-          <a class="btn btn--primary btn--small" href="https://maps.app.goo.gl/D1BH2muuBQ46mqYa6" target="_blank" rel="noopener">Route planen</a>
+          <a class="btn btn--primary btn--small" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bao+Sushi+Dreieich%2C+Frankfurter+Stra%C3%9Fe+33%2C+63303+Dreieich" target="_blank" rel="noopener">Route planen</a>
         </div>
 
         <div>
@@ -489,13 +498,45 @@
       </div>
     </section>
 
+    <!-- Delivery -->
+    <section class="section section--white" id="lieferung">
+      <div class="shell split delivery">
+        <div class="split__copy">
+          <p class="eyebrow">Lieferservice</p>
+          <h2>Wir liefern auch zu dir</h2>
+          <p>Ruf einfach an und gib deine Bestellung durch. Wir bringen dir dein Essen frisch nach Hause oder ins Büro.</p>
+          <div class="delivery__party">
+            <p><strong>Geburtstags- und Partyservice</strong><br>Lieferung im Wärmebehälter.</p>
+          </div>
+          <div class="split__actions">
+            <a class="btn btn--primary btn--small" href="tel:+496103803524">Jetzt anrufen: 06103 803524</a>
+          </div>
+        </div>
+
+        <div>
+          <table class="delivery__table">
+            <caption class="visually-hidden">Liefergebiete mit Mindestbestellwert und Lieferkosten</caption>
+            <thead>
+              <tr><th scope="col">Liefergebiet</th><th scope="col">Mindest&shy;bestellwert</th><th scope="col">Liefer&shy;kosten</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Sprendlingen</th><td>20,00 €</td><td>2,50 €</td></tr>
+              <tr><th scope="row">Buchschlag, Dreieichenhain</th><td>30,00 €</td><td>3,00 €</td></tr>
+              <tr><th scope="row">Götzenhain, Langen, Neu-Isenburg</th><td>40,00 €</td><td>4,00 €</td></tr>
+            </tbody>
+          </table>
+          <p class="delivery__note">Alle Preise in Euro inklusive der gesetzlichen Mehrwertsteuer.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Order CTA -->
     <section class="cta" id="bestellen">
       <div class="shell cta__grid">
         <div>
           <p class="eyebrow eyebrow--light">Bestellen</p>
           <h2>Keine Lust zu warten?</h2>
-          <p>Dann ruf kurz bei uns an und gib deine Bestellung durch. Wir legen direkt los, und du holst dein frisches Essen einfach ab, sobald es fertig ist.</p>
+          <p>Dann ruf kurz bei uns an und gib deine Bestellung durch. Wir legen direkt los, und du holst dein frisches Essen ab, sobald es fertig ist, oder wir liefern es dir.</p>
           <div class="cta__actions">
             <a class="btn btn--primary" href="#speisekarte">Zur Speisekarte</a>
             <a class="btn btn--ghost" href="tel:+496103803524">
@@ -534,6 +575,7 @@
         <ul class="footer__links">
           <li><a href="index.html">Startseite</a></li>
           <li><a href="#speisekarte">Speisekarte</a></li>
+          <li><a href="#lieferung">Lieferservice</a></li>
           <li><a href="impressum.html">Impressum</a></li>
         </ul>
       </div>

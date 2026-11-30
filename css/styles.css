@@ -1054,6 +1054,74 @@ button {
   margin: 0;
 }
 
+.contact-note p + p {
+  margin-top: 10px;
+}
+
+/* Delivery --------------------------------------------------------------- */
+.delivery {
+  align-items: start;
+}
+
+.delivery__party {
+  margin-top: 24px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--accent-3);
+  background: var(--base);
+}
+
+.split__copy .delivery__party p {
+  color: var(--contrast);
+}
+
+.delivery__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.delivery__table th,
+.delivery__table td {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+
+.delivery__table th + th,
+.delivery__table td {
+  padding-left: 20px;
+  text-align: right;
+}
+
+.delivery__table td {
+  white-space: nowrap;
+}
+
+.delivery__table thead th {
+  padding-top: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--contrast-3);
+  border-bottom-color: rgba(28, 25, 23, 0.28);
+}
+
+.delivery__table tbody th {
+  font-weight: 600;
+}
+
+.delivery__table td {
+  color: var(--contrast-2);
+}
+
+.delivery__note {
+  margin: 14px 0 0;
+  font-size: 0.85rem;
+  color: var(--contrast-3);
+}
+
 /* Imprint ---------------------------------------------------------------- */
 .imprint {
   padding-block: clamp(56px, 7vw, 96px);
